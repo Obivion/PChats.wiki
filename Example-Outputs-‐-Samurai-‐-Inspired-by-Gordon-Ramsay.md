@@ -1,5 +1,7 @@
 Samurai setup, inspired by Gordon Ramsay, Everything has a critical, WARNING: THIS ONE WILL SPAM AND RISK BEING /BLIST
 
+(I need to learn how to add pages in github properly)
+
 return {
     description = "A Gordon Ramsay-inspired theme, full of fiery commentary and cutting humor for Samurai abilities.",
     ["Meikyo Shisui"] = {
