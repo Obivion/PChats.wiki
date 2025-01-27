@@ -41,16 +41,16 @@ Personally I am doing 1 critical message, 2 Fun and 2 unique. For Fun grouping I
 
 # Corsair
 ## Critical
-"Dark Shot" - Reference to dispelling the target
-"Light Shot" - Reference to sleeping the target
-"Random Deal" - Randomly resets some ability cooldowns for the party
-"Snake Eye" - Forces the players next Phantom rolls to be 1
-"Fold" - Removes a bust roll, annoyed
-"Triple Shot" - Fires 3 times for ever shot, very happy
-"Crooked Cards" - Cheating!, makes the players next phantom roll better
-"Wild Card" - Ultimate ability, Potential to reset all party abilities, or nothing. out come unknown until after
+* "Dark Shot" - Reference to dispelling the target
+* "Light Shot" - Reference to sleeping the target
+* "Random Deal" - Randomly resets some ability cooldowns for the party
+* "Snake Eye" - Forces the players next Phantom rolls to be 1
+* "Fold" - Removes a bust roll, annoyed
+* "Triple Shot" - Fires 3 times for ever shot, very happy
+* "Crooked Cards" - Cheating!, makes the players next phantom roll better
+* "Wild Card" - Ultimate ability, Potential to reset all party abilities, or nothing. out come unknown until after
 
 ## Fun
-"Savage Blade" - Powerful sword weapon skill
-"Leaden Salute" - Overpowered Dark based gun Weapon skill
-"Wildfire" - Powerful Fire based gun weapon skill
+* "Savage Blade" - Powerful sword weapon skill
+* "Leaden Salute" - Overpowered Dark based gun Weapon skill
+* "Wildfire" - Powerful Fire based gun weapon skill
